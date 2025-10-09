@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=peramprakash&label=Profile%20views&color=0e75b6&style=flat" alt="peramprakash" /> </p>
 
-- 🔭 I’m currently working on **Machine Learning and Python Fullstack Projects**
+- 🔭 I’m currently working on **Data Engineering Projects and Learning Data Engineering Technologies**
 
 - 🌱 I’m currently learning **DSA using JAVA**
 
